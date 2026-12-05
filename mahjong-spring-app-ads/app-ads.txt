@@ -1,5 +1,6 @@
-# MAHJONG SPRING — app-ads.txt
+# Authorized sellers — Mahjong SPRING and CLASSIC
 google.com, pub-6156397231991619, DIRECT, f08c47fec0942fa0
+pubmatic.com, 159856, DIRECT, 5d62403b186f2ace
 
 # CAS.ai Updated Nov 30, 2026
 OwnerDomain=cas.ai
